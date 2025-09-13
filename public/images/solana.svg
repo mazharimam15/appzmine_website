@@ -1,0 +1,9 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 11.969h16v-2.03H4v2.03zm0 4.122h16v-2.03H4v2.03zm0-8.243h16V5.817H4v2.03z" fill="url(#solana-gradient)" />
+<defs>
+<linearGradient id="solana-gradient" x1="4" y1="12.0005" x2="20" y2="12.0005" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00FFA3"/>
+<stop offset="1" stop-color="#DC1FFF"/>
+</linearGradient>
+</defs>
+</svg>

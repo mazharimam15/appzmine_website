@@ -1,0 +1,25 @@
+@layer components {
+  .glass-icon {
+    position: relative;
+    background: linear-gradient(135deg, rgba(255,255,255,0.35), rgba(255,255,255,0.1));
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), 0 4px 12px rgba(0,0,0,0.08);
+  }
+  .dark .glass-icon {
+    background: linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.06));
+    border-color: rgba(255,255,255,0.12);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.1), 0 4px 12px rgba(0,0,0,0.25);
+  }
+  .glass-icon::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.6), rgba(255,255,255,0) 60%);
+    opacity: 0.5;
+    pointer-events: none;
+    mix-blend-mode: screen;
+  }
+}
